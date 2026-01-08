@@ -33,7 +33,7 @@ export const About = () => {
           {/* about me */}
           <p className='text-xs sm:text-base md:text-base text-gray-300 mb-10 leading-relaxed '>I am a passionate frontend developer who enjoys turning ideas into interactive and responsive web experiences. I work primarily with React and Tailwind CSS, focusing on clean design, usability, and performance. I love learning new technologies, experimenting with UI animations, and improving my skills through real-world projects. My goal is to build applications that are both visually appealing and easy to use.</p>
 
-          <a href='https://drive.google.com/file/d/1DLzRXnZMWNUtQsHUfkB4Xp2cFy4qazwt/view?usp=sharing' target='_blank' rel='noopener noreferrer' className='inline-block text-white py-1.5 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105'
+          <a href='https://drive.google.com/file/d/1I_1Qoiwi5n4Nc805sCEmBIXWznrpHMdW/view?usp=sharing' target='_blank' rel='noopener noreferrer' className='inline-block text-white py-1.5 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105'
           style={{
             background: 'linear-gradient(90deg, #8245ec, #a855f7)',
             boxShadow: '0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 40px #8245ec'
